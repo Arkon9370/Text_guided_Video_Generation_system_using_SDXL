@@ -1,5 +1,5 @@
-Text-Guided Video Generation System using SDXL
-==============================================
+Text-Guided Video Generation System using SDXL and SVD
+======================================================
 
 This project demonstrates a text-to-video generation pipeline that creates short video clips from a textual prompt. It leverages the power of Stability AI's advanced models: Stable Diffusion XL (SDXL) for generating a high-quality initial image and Stable Video Diffusion (SVD) for animating that image into a video. The system is designed to be memory-efficient by using CPU offloading, making it possible to run on platforms with limited VRAM like Kaggle and Colab.
 
