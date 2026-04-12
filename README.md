@@ -174,7 +174,7 @@ The underlying models are subject to their respective Stability AI licenses — 
 
 ---
 
-## 🙏 Acknowledgements
+## Acknowledgements
 
 - [Stability AI](https://stability.ai/) — SDXL and Stable Video Diffusion models
 - [Hugging Face Diffusers](https://github.com/huggingface/diffusers) — pipeline infrastructure
